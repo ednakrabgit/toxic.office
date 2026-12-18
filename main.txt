@@ -1,0 +1,20 @@
+ขอ prompt และสร้าง BRD ระบบ
+
+1) ต้องการ www สำหรับให้ admin ใช้ มีกำหนด user + password ก่อนเข้าใช้
+	- admin จะมีหลายคน
+2) เป็น www สำหรับรวม content เกี่ยวกับ office เพื่อนำ content ไป generate ภาพ และ clip สั้นเพื่อ post facebook
+3) content จะประกอบด้วย
+	- ตัวละคร 
+		ในระบบจากมี prompt + ภาพตัวละคร สำหรับกำหนดตัวละครไว้เลือกใช้ได้
+	- content
+		มีระบบเพิ่ม content เพื่อรวม idea และ เก็บเป็น prompt ไว้ใช้
+4) ระบบ generate ภาพการ์ตูน และ clip สั้น และเก็บไว้ในระบบเพื่อเตรียม post facebook / IG / TikTok สำหรับ content ไหนที่ gen แล้วจะมีบอกสถานะว่า gen แล้ว
+และสามารถ gen สะสมหลายครั้งได้จาก prompt เดียวกัน
+5) ระบบ post facebook / IG / TikTok อัตโนมัติ โดยเป็น multi selection โดยต้องเปิด และ login หน้า facebook / IG / TikTok ไว้รอ
+
+อื่น ๆ แนะนำด้วยอย่างละเอียดที่ควรมี
+
+GIT
+https://github.com/ednakrabgit/toxic.office
+
+วาง www ไว้ที่ cloud run
